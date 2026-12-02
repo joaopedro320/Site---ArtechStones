@@ -1,0 +1,16 @@
+{
+  "id": "preto-absoluto",
+  "name": "Preto Absoluto",
+  "line": "natural",
+  "type": "granite",
+  "image": "preto-absoluto.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.06,
+    1.54
+  ],
+  "order": 314
+}

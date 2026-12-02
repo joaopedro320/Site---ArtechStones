@@ -1,0 +1,13 @@
+{
+  "id": "prime-branco",
+  "name": "Prime Branco",
+  "line": "quartzo",
+  "image": "prime-branco.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.23,
+    1.64
+  ],
+  "order": 113
+}

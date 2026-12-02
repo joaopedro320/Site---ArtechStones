@@ -1,0 +1,13 @@
+{
+  "id": "cinza-quartzo",
+  "name": "Cinza",
+  "line": "quartzo",
+  "image": "cinza-quartzo.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.22,
+    1.62
+  ],
+  "order": 105
+}

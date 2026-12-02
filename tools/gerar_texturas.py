@@ -108,6 +108,9 @@ S = {
     "silver-grey-quartzo": lambda r: quartz(r, "#a9abad", [("#c4c6c8", .02), ("#8b8d8f", .02)]),
     "calacatta-quartzo": lambda r: marble(r, "#f6f5f2", "#edece8", [("#8d8d8b", .7, 70, .8)]),
     "calacatta-gold-quartzo": lambda r: marble(r, "#f7f4ef", "#eee9e2", [("#c19c62", .8, 70, .85), ("#a7a39d", .45, 100, .5)]),
+    "azul-intenso": lambda r: quartz(r, "#1f3a6b", [("#2b4f8a", .015), ("#16294d", .012)]),
+    "sky-black": lambda r: marble(r, "#151515", "#1e1e1e", [("#d9d6d0", .7, 60, .7)]),
+    "sky-white": lambda r: marble(r, "#f4f4f2", "#ebebe8", [("#9a9a98", .55, 70, .7)]),
     # ArtechNano
     "artechnano-branco": lambda r: quartz(r, "#fbfbfa", None, var=3),
     # Pedras naturais

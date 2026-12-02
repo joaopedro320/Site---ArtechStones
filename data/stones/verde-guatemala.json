@@ -1,0 +1,14 @@
+{
+  "id": "verde-guatemala",
+  "name": "Verde Guatemala",
+  "line": "natural",
+  "type": "marble",
+  "image": "verde-guatemala.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    2.95,
+    1.5
+  ],
+  "order": 315
+}

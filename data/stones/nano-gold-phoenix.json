@@ -1,0 +1,13 @@
+{
+  "id": "nano-gold-phoenix",
+  "name": "Gold Phoenix",
+  "line": "nano",
+  "image": "nano-gold-phoenix.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    2.86,
+    1.64
+  ],
+  "order": 201
+}

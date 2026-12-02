@@ -1,0 +1,16 @@
+{
+  "id": "waterfall",
+  "name": "Waterfall",
+  "line": "laminas",
+  "image": "waterfall.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 16
+}

@@ -2,10 +2,15 @@
   "id": "moulin-rouge",
   "name": "Moulin Rouge",
   "line": "natural",
+  "type": "quartzite",
   "image": "moulin-rouge.jpg",
   "soldOut": false,
   "finishes": [
     "Levigado"
   ],
-  "order": 24
+  "slab": [
+    3.02,
+    2.02
+  ],
+  "order": 334
 }

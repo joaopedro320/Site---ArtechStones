@@ -1,0 +1,14 @@
+{
+  "id": "xango",
+  "name": "Xangô",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "xango.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    2.8,
+    1.6
+  ],
+  "order": 331
+}

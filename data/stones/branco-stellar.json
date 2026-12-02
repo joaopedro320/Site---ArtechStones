@@ -5,6 +5,9 @@
   "image": "branco-stellar.jpg",
   "soldOut": false,
   "finishes": [],
-  "order": 13,
-  "illustrative": true
+  "slab": [
+    3.22,
+    1.62
+  ],
+  "order": 109
 }

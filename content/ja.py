@@ -28,6 +28,7 @@ L = {
   "no_results": "該当するストーンが見つかりません。別のキーワードをお試しいただくか、チームにお問い合わせください。在庫リストをお送りします。",
   "stones_count": "{n} 種類",
   "granite": "御影石", "marble": "大理石",
+  "quartzite": "クォーツァイト", "slab": "スラブ {w} × {h} m",
   "breadcrumb": "現在の位置",
   "gallery_open": "写真を拡大",
   "gallery_prev": "前の写真", "gallery_next": "次の写真",

@@ -1,0 +1,15 @@
+{
+  "id": "light-grey",
+  "name": "Light Grey",
+  "line": "laminas",
+  "image": "light-grey.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 6
+}

@@ -1,0 +1,14 @@
+{
+  "id": "branco-parana",
+  "name": "Branco Paraná",
+  "line": "natural",
+  "type": "marble",
+  "image": "branco-parana.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.17,
+    2.04
+  ],
+  "order": 304
+}

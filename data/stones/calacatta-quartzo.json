@@ -1,10 +1,13 @@
 {
   "id": "calacatta-quartzo",
-  "name": "Calacatta",
+  "name": "Calacatta Cinza",
   "line": "quartzo",
   "image": "calacatta-quartzo.jpg",
   "soldOut": false,
   "finishes": [],
-  "order": 25,
-  "illustrative": true
+  "slab": [
+    3.22,
+    1.62
+  ],
+  "order": 102
 }

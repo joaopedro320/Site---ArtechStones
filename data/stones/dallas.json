@@ -1,11 +1,14 @@
 {
   "id": "dallas",
-  "name": "Dallas",
+  "name": "Branco Dallas",
   "line": "natural",
   "type": "granite",
   "image": "dallas.jpg",
   "soldOut": false,
   "finishes": [],
-  "order": 30,
-  "illustrative": true
+  "slab": [
+    2.93,
+    1.97
+  ],
+  "order": 326
 }

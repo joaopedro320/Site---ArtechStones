@@ -1,0 +1,14 @@
+{
+  "id": "bianco-superiore",
+  "name": "Bianco Superiore",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "bianco-superiore.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.27,
+    2.02
+  ],
+  "order": 338
+}

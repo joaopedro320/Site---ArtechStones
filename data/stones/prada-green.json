@@ -1,0 +1,16 @@
+{
+  "id": "prada-green",
+  "name": "Prada Green",
+  "line": "laminas",
+  "image": "prada-green.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Acetinado",
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 23
+}

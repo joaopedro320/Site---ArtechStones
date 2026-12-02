@@ -1,0 +1,14 @@
+{
+  "id": "sky-black",
+  "name": "Sky Black",
+  "line": "quartzo",
+  "soldOut": true,
+  "finishes": [],
+  "slab": [
+    3.22,
+    1.62
+  ],
+  "order": 107,
+  "image": "sky-black.jpg",
+  "illustrative": true
+}

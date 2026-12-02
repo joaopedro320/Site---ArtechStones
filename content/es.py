@@ -28,6 +28,7 @@ L = {
   "no_results": "Ninguna piedra coincide con ese nombre. Pruebe otro término o consulte al equipo, la lista completa de stock se envía bajo pedido.",
   "stones_count": "{n} piedras",
   "granite": "Granito", "marble": "Mármol",
+  "quartzite": "Cuarcita", "slab": "Plancha {w} × {h} m",
   "breadcrumb": "Usted está en",
   "gallery_open": "Ampliar foto",
   "gallery_prev": "Foto anterior", "gallery_next": "Foto siguiente",

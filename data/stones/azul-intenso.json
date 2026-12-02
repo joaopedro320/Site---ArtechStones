@@ -1,0 +1,14 @@
+{
+  "id": "azul-intenso",
+  "name": "Azul Intenso",
+  "line": "quartzo",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.22,
+    1.62
+  ],
+  "order": 106,
+  "image": "azul-intenso.jpg",
+  "illustrative": true
+}

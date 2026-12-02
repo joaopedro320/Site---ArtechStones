@@ -1,0 +1,16 @@
+{
+  "id": "travertino-romano",
+  "name": "Travertino Romano",
+  "line": "natural",
+  "type": "marble",
+  "image": "travertino-romano.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Bruto"
+  ],
+  "slab": [
+    2.76,
+    1.65
+  ],
+  "order": 317
+}

@@ -1,0 +1,16 @@
+{
+  "id": "taj-mahal-laminas",
+  "name": "Taj Mahal",
+  "line": "laminas",
+  "image": "taj-mahal-laminas.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 1
+}

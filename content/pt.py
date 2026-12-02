@@ -28,6 +28,7 @@ L = {
   "no_results": "Nenhuma pedra com esse nome. Tente outro termo ou fale com a equipe, a lista completa de estoque é enviada sob consulta.",
   "stones_count": "{n} pedras",
   "granite": "Granito", "marble": "Mármore",
+  "quartzite": "Quartzito", "slab": "Chapa {w} × {h} m",
   "breadcrumb": "Você está em",
   "gallery_open": "Ampliar foto",
   "gallery_prev": "Foto anterior", "gallery_next": "Próxima foto",

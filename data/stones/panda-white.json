@@ -1,0 +1,10 @@
+{
+  "id": "panda-white",
+  "name": "Panda White",
+  "line": "natural",
+  "type": "marble",
+  "image": "panda-white.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "order": 342
+}

@@ -6,6 +6,9 @@
   "image": "verde-ubatuba.jpg",
   "soldOut": false,
   "finishes": [],
-  "order": 28,
-  "illustrative": true
+  "slab": [
+    3.04,
+    2.0
+  ],
+  "order": 320
 }

@@ -1,0 +1,15 @@
+{
+  "id": "gold-silk",
+  "name": "Gold Silk",
+  "line": "laminas",
+  "image": "gold-silk.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 32
+}

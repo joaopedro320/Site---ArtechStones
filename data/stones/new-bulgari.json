@@ -1,0 +1,16 @@
+{
+  "id": "new-bulgari",
+  "name": "New Bulgari",
+  "line": "laminas",
+  "image": "new-bulgari.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 17
+}

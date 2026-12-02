@@ -1,0 +1,15 @@
+{
+  "id": "cloudy-yarn",
+  "name": "Cloudy Yarn",
+  "line": "laminas",
+  "image": "cloudy-yarn.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 30
+}

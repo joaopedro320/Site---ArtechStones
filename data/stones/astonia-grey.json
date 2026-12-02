@@ -1,0 +1,15 @@
+{
+  "id": "astonia-grey",
+  "name": "Astonia Grey",
+  "line": "laminas",
+  "image": "astonia-grey.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 36
+}

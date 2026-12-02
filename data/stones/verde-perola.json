@@ -5,7 +5,12 @@
   "type": "granite",
   "image": "verde-perola.jpg",
   "soldOut": false,
-  "finishes": [],
-  "order": 34,
-  "illustrative": true
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.24,
+    2.09
+  ],
+  "order": 312
 }

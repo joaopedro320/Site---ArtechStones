@@ -1,10 +1,16 @@
 {
   "id": "nero-marquina",
-  "name": "Nero Marquina",
+  "name": "Black Marquina",
   "line": "laminas",
   "image": "nero-marquina.jpg",
   "soldOut": false,
-  "finishes": [],
-  "order": 9,
-  "illustrative": true
+  "finishes": [
+    "Acetinado",
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 14
 }

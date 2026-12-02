@@ -1,0 +1,16 @@
+{
+  "id": "verde-alpi",
+  "name": "Verde Alpi",
+  "line": "natural",
+  "type": "marble",
+  "image": "verde-alpi.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.05,
+    1.82
+  ],
+  "order": 316
+}

@@ -28,6 +28,7 @@ L = {
   "no_results": "No stone matches that name. Try another term or ask the team, the full stocklist is sent on request.",
   "stones_count": "{n} stones",
   "granite": "Granite", "marble": "Marble",
+  "quartzite": "Quartzite", "slab": "Slab {w} × {h} m",
   "breadcrumb": "You are here",
   "gallery_open": "Enlarge photo",
   "gallery_prev": "Previous photo", "gallery_next": "Next photo",

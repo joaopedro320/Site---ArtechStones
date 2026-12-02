@@ -5,6 +5,9 @@
   "image": "calacatta-gold-quartzo.jpg",
   "soldOut": false,
   "finishes": [],
-  "order": 26,
-  "illustrative": true
+  "slab": [
+    3.22,
+    1.62
+  ],
+  "order": 103
 }

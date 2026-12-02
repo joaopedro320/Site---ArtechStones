@@ -1,0 +1,16 @@
+{
+  "id": "travertino-laminas",
+  "name": "Travertino",
+  "line": "laminas",
+  "image": "travertino-laminas.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 2
+}

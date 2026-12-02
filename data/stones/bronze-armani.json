@@ -1,0 +1,16 @@
+{
+  "id": "bronze-armani",
+  "name": "Bronze Armani",
+  "line": "laminas",
+  "image": "bronze-armani.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 8
+}

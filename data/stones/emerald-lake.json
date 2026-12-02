@@ -1,0 +1,10 @@
+{
+  "id": "emerald-lake",
+  "name": "Emerald Lake",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "emerald-lake.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "order": 303
+}

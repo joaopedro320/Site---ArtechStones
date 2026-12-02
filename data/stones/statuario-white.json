@@ -1,0 +1,15 @@
+{
+  "id": "statuario-white",
+  "name": "Statuario White",
+  "line": "laminas",
+  "image": "statuario-white.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 29
+}

@@ -1,0 +1,14 @@
+{
+  "id": "laguna-bay",
+  "name": "Laguna Bay",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "laguna-bay.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.26,
+    2.02
+  ],
+  "order": 336
+}

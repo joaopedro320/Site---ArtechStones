@@ -1,0 +1,14 @@
+{
+  "id": "branco-parana-rozze",
+  "name": "Branco Paraná Rozze",
+  "line": "natural",
+  "type": "marble",
+  "image": "branco-parana-rozze.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.0,
+    2.1
+  ],
+  "order": 305
+}

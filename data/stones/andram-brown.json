@@ -1,0 +1,15 @@
+{
+  "id": "andram-brown",
+  "name": "Andram Brown",
+  "line": "laminas",
+  "image": "andram-brown.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 25
+}

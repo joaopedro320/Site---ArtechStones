@@ -1,0 +1,14 @@
+{
+  "id": "bege-bahia",
+  "name": "Bege Bahia",
+  "line": "natural",
+  "type": "marble",
+  "image": "bege-bahia.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.05,
+    1.8
+  ],
+  "order": 306
+}

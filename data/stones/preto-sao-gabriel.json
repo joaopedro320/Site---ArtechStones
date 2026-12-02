@@ -6,6 +6,9 @@
   "image": "preto-sao-gabriel.jpg",
   "soldOut": false,
   "finishes": [],
-  "order": 33,
-  "illustrative": true
+  "slab": [
+    3.25,
+    1.9
+  ],
+  "order": 325
 }

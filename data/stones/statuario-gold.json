@@ -1,0 +1,15 @@
+{
+  "id": "statuario-gold",
+  "name": "Statuario Gold",
+  "line": "laminas",
+  "image": "statuario-gold.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 28
+}

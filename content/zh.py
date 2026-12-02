@@ -28,6 +28,7 @@ L = {
   "no_results": "没有找到该名称的石材。请尝试其他关键词，或联系我们的团队索取完整库存清单。",
   "stones_count": "{n} 款石材",
   "granite": "花岗岩", "marble": "大理石",
+  "quartzite": "石英岩", "slab": "板材 {w} × {h} 米",
   "breadcrumb": "当前位置",
   "gallery_open": "放大图片",
   "gallery_prev": "上一张", "gallery_next": "下一张",

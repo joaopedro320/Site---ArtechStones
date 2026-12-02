@@ -1,0 +1,13 @@
+{
+  "id": "calacatta-laza-gold",
+  "name": "Calacatta Laza Gold",
+  "line": "laminas",
+  "image": "calacatta-laza-gold.jpg",
+  "soldOut": true,
+  "finishes": [],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 9
+}

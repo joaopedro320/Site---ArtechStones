@@ -1,0 +1,17 @@
+{
+  "id": "preto-via-lactea",
+  "name": "Preto Via Láctea",
+  "line": "natural",
+  "type": "granite",
+  "image": "preto-via-lactea.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido",
+    "Escovado"
+  ],
+  "slab": [
+    3.17,
+    2.0
+  ],
+  "order": 321
+}

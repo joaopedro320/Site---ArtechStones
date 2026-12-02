@@ -1,0 +1,16 @@
+{
+  "id": "renaissance",
+  "name": "Renaissance",
+  "line": "natural",
+  "type": "marble",
+  "image": "renaissance.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    2.95,
+    1.92
+  ],
+  "order": 313
+}

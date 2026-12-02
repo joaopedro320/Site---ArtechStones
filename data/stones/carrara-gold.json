@@ -1,0 +1,16 @@
+{
+  "id": "carrara-gold",
+  "name": "Carrara Gold",
+  "line": "laminas",
+  "image": "carrara-gold.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 11
+}

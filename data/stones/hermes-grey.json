@@ -1,0 +1,15 @@
+{
+  "id": "hermes-grey",
+  "name": "Hermes Grey",
+  "line": "laminas",
+  "image": "hermes-grey.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 31
+}

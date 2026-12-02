@@ -1,10 +1,16 @@
 {
   "id": "carrara",
-  "name": "Carrara",
+  "name": "Carrara Cinza",
   "line": "laminas",
   "image": "carrara.jpg",
   "soldOut": false,
-  "finishes": [],
-  "order": 5,
-  "illustrative": true
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 10
 }

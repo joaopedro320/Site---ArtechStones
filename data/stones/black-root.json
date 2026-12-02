@@ -1,0 +1,15 @@
+{
+  "id": "black-root",
+  "name": "Black Root",
+  "line": "laminas",
+  "image": "black-root.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 18
+}

@@ -1,0 +1,10 @@
+{
+  "id": "mont-blanc",
+  "name": "Mont Blanc",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "mont-blanc.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "order": 343
+}

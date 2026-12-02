@@ -1,0 +1,16 @@
+{
+  "id": "taj-mahal",
+  "name": "Taj Mahal",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "taj-mahal.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.05,
+    2.0
+  ],
+  "order": 311
+}

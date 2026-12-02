@@ -1,0 +1,15 @@
+{
+  "id": "armani-dark-grey",
+  "name": "Armani Dark Grey",
+  "line": "laminas",
+  "image": "armani-dark-grey.jpg",
+  "soldOut": true,
+  "finishes": [
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 20
+}

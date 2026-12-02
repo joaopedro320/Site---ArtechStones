@@ -1,10 +1,13 @@
 {
   "id": "liso-bege",
-  "name": "Liso Bege",
+  "name": "Bege",
   "line": "quartzo",
   "image": "liso-bege.jpg",
   "soldOut": false,
   "finishes": [],
-  "order": 20,
-  "illustrative": true
+  "slab": [
+    3.22,
+    1.62
+  ],
+  "order": 104
 }

@@ -1,0 +1,16 @@
+{
+  "id": "borguini",
+  "name": "Borguini",
+  "line": "laminas",
+  "image": "borguini.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 7
+}

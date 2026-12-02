@@ -1,0 +1,10 @@
+{
+  "id": "black-taurus",
+  "name": "Black Taurus",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "black-taurus.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "order": 340
+}

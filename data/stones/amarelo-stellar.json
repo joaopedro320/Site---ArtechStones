@@ -5,6 +5,9 @@
   "image": "amarelo-stellar.jpg",
   "soldOut": false,
   "finishes": [],
-  "order": 18,
-  "illustrative": true
+  "slab": [
+    3.22,
+    1.62
+  ],
+  "order": 110
 }

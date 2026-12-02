@@ -1,0 +1,16 @@
+{
+  "id": "cinza-castelo",
+  "name": "Cinza Castelo",
+  "line": "natural",
+  "type": "granite",
+  "image": "cinza-castelo.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.09,
+    2.04
+  ],
+  "order": 310
+}

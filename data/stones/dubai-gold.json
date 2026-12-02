@@ -1,0 +1,15 @@
+{
+  "id": "dubai-gold",
+  "name": "Dubai Gold",
+  "line": "laminas",
+  "image": "dubai-gold.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 12
+}

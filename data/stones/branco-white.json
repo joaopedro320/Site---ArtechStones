@@ -1,10 +1,16 @@
 {
   "id": "branco-white",
-  "name": "Branco White",
+  "name": "Branco",
   "line": "laminas",
   "image": "branco-white.jpg",
   "soldOut": false,
-  "finishes": [],
-  "order": 12,
-  "illustrative": true
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 3
 }

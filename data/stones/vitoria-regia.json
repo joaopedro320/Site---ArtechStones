@@ -2,10 +2,15 @@
   "id": "vitoria-regia",
   "name": "Vitória Régia",
   "line": "natural",
+  "type": "quartzite",
   "image": "vitoria-regia.jpg",
   "soldOut": false,
   "finishes": [
     "Polido"
   ],
-  "order": 20
+  "slab": [
+    3.18,
+    2.03
+  ],
+  "order": 335
 }

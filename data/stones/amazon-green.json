@@ -1,0 +1,15 @@
+{
+  "id": "amazon-green",
+  "name": "Amazon Green",
+  "line": "laminas",
+  "image": "amazon-green.jpg",
+  "soldOut": true,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 22
+}

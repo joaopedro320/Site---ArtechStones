@@ -4,7 +4,13 @@
   "line": "laminas",
   "image": "sahara-noir.jpg",
   "soldOut": false,
-  "finishes": [],
-  "order": 11,
-  "illustrative": true
+  "finishes": [
+    "Acetinado",
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 24
 }

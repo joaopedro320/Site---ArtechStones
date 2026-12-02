@@ -1,11 +1,16 @@
 {
   "id": "itaunas",
-  "name": "Itaúnas",
+  "name": "Branco Itaúnas",
   "line": "natural",
   "type": "granite",
   "image": "itaunas.jpg",
   "soldOut": false,
-  "finishes": [],
-  "order": 31,
-  "illustrative": true
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.05,
+    1.97
+  ],
+  "order": 308
 }

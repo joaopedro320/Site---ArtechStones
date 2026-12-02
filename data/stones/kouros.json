@@ -1,0 +1,16 @@
+{
+  "id": "kouros",
+  "name": "Kouros",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "kouros.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Escovado"
+  ],
+  "slab": [
+    3.25,
+    2.01
+  ],
+  "order": 302
+}

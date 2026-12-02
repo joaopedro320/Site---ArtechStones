@@ -371,7 +371,14 @@ FIN = {"Polido": {"en": "Polished", "es": "Pulido", "zh": "抛光面", "ja": "�
        "Flameado": {"en": "Flamed", "es": "Flameado", "zh": "火烧面", "ja": "バーナー仕上げ"},
        "Acetinado": {"en": "Satin", "es": "Satinado", "zh": "缎面", "ja": "サテン仕上げ"},
        "Escovado": {"en": "Brushed", "es": "Cepillado", "zh": "拉丝面", "ja": "ブラッシュ仕上げ"},
-       "Apicoado": {"en": "Bush-hammered", "es": "Abujardado", "zh": "荔枝面", "ja": "ビシャン仕上げ"}}
+       "Apicoado": {"en": "Bush-hammered", "es": "Abujardado", "zh": "荔枝面", "ja": "ビシャン仕上げ"},
+       "Bruto": {"en": "Unfinished", "es": "En bruto", "zh": "毛板", "ja": "未加工"}}
+
+def slab_t(ctx, s):
+    sl = s.get("slab")
+    if not sl or len(sl) != 2: return ""
+    f = (lambda v: f"{float(v):.2f}".replace(".", ",")) if ctx.lang in ("pt", "es") else (lambda v: f"{float(v):.2f}")
+    return ctx.ui["slab"].format(w=f(sl[0]), h=f(sl[1]))
 
 def fin_t(ctx, f):
     return FIN.get(f.strip(), {}).get(ctx.lang, f.strip()) if ctx.lang != "pt" else f.strip()
@@ -393,6 +400,7 @@ def stone_card(ctx, s):
     so = f'<span class="badge">{esc(ui["sold_out"])}</span>' if s.get("soldOut") else ""
     fin = f'<p class="stone-fin">{esc(", ".join(fin_t(ctx, f) for f in s["finishes"]))}</p>' if s.get("finishes") else ""
     note = "" if s.get("image") else f'<p class="stone-note">{esc(ui["photo_soon"])}</p>'
+    sz = slab_t(ctx, s); fin += f'<p class="stone-size">{esc(sz)}</p>' if sz else ""
     return f"""<article class="stone{' is-sold' if s.get('soldOut') else ''}" id="{s['id']}" data-line="{s['line']}" data-name="{esc(s['name'].lower())}">
 <div class="stone-media">{media}{so}</div>
 <div class="stone-body"><p class="stone-line">{esc(kind)}</p><h3>{esc(s['name'])}</h3>{fin}{note}

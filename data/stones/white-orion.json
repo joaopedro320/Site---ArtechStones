@@ -1,0 +1,14 @@
+{
+  "id": "white-orion",
+  "name": "White Orion",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "white-orion.jpg",
+  "soldOut": true,
+  "finishes": [],
+  "slab": [
+    3.13,
+    2.07
+  ],
+  "order": 327
+}

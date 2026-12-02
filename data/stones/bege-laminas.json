@@ -1,0 +1,15 @@
+{
+  "id": "bege-laminas",
+  "name": "Bege",
+  "line": "laminas",
+  "image": "bege-laminas.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 5
+}

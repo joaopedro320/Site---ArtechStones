@@ -1,0 +1,15 @@
+{
+  "id": "camila-white",
+  "name": "Camila White",
+  "line": "laminas",
+  "image": "camila-white.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 27
+}

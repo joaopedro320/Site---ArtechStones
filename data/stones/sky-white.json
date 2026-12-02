@@ -1,0 +1,14 @@
+{
+  "id": "sky-white",
+  "name": "Sky White",
+  "line": "quartzo",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.22,
+    1.62
+  ],
+  "order": 108,
+  "image": "sky-white.jpg",
+  "illustrative": true
+}

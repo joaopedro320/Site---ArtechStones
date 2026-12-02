@@ -1,0 +1,15 @@
+{
+  "id": "saphire",
+  "name": "Saphire",
+  "line": "laminas",
+  "image": "saphire.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 35
+}

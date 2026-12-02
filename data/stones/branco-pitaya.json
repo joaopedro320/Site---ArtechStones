@@ -1,0 +1,14 @@
+{
+  "id": "branco-pitaya",
+  "name": "Branco Pitaya",
+  "line": "natural",
+  "type": "granite",
+  "image": "branco-pitaya.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.06,
+    1.98
+  ],
+  "order": 307
+}

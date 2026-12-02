@@ -1,0 +1,14 @@
+{
+  "id": "maestro-green",
+  "name": "Maestro Green",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "maestro-green.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.32,
+    2.02
+  ],
+  "order": 319
+}

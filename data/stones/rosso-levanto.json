@@ -1,0 +1,14 @@
+{
+  "id": "rosso-levanto",
+  "name": "Rosso Levanto",
+  "line": "natural",
+  "type": "marble",
+  "image": "rosso-levanto.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    2.63,
+    1.72
+  ],
+  "order": 333
+}

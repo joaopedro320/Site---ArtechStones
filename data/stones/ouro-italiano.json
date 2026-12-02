@@ -1,0 +1,16 @@
+{
+  "id": "ouro-italiano",
+  "name": "Ouro Italiano",
+  "line": "laminas",
+  "image": "ouro-italiano.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 13
+}

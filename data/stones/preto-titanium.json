@@ -1,0 +1,14 @@
+{
+  "id": "preto-titanium",
+  "name": "Preto Titanium",
+  "line": "natural",
+  "type": "granite",
+  "image": "preto-titanium.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.29,
+    1.94
+  ],
+  "order": 329
+}

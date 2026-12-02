@@ -3,8 +3,13 @@
   "name": "Arabescato Vagli",
   "line": "laminas",
   "image": "arabescato-vagli.jpg",
-  "soldOut": false,
-  "finishes": [],
-  "order": 2,
-  "illustrative": true
+  "soldOut": true,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 21
 }

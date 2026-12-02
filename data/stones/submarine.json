@@ -1,0 +1,15 @@
+{
+  "id": "submarine",
+  "name": "Submarine",
+  "line": "laminas",
+  "image": "submarine.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 34
+}

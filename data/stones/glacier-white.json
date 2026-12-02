@@ -1,0 +1,16 @@
+{
+  "id": "glacier-white",
+  "name": "Glacier White",
+  "line": "laminas",
+  "image": "glacier-white.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido",
+    "Acetinado"
+  ],
+  "slab": [
+    3.2,
+    1.6
+  ],
+  "order": 15
+}

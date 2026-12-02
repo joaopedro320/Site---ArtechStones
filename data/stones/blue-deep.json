@@ -1,0 +1,14 @@
+{
+  "id": "blue-deep",
+  "name": "Blue Deep",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "blue-deep.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.43,
+    1.96
+  ],
+  "order": 337
+}

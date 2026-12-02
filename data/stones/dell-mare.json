@@ -1,0 +1,16 @@
+{
+  "id": "dell-mare",
+  "name": "Dell Mare",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "dell-mare.jpg",
+  "soldOut": false,
+  "finishes": [
+    "Polido"
+  ],
+  "slab": [
+    3.3,
+    2.04
+  ],
+  "order": 309
+}

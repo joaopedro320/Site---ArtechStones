@@ -1,0 +1,14 @@
+{
+  "id": "vivid-green",
+  "name": "Vivid Green",
+  "line": "natural",
+  "type": "quartzite",
+  "image": "vivid-green.jpg",
+  "soldOut": false,
+  "finishes": [],
+  "slab": [
+    3.22,
+    2.03
+  ],
+  "order": 318
+}

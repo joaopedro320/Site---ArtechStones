@@ -1,0 +1,13 @@
+{
+  "id": "prime-bege",
+  "name": "Prime Bege",
+  "line": "quartzo",
+  "image": "prime-bege.jpg",
+  "soldOut": true,
+  "finishes": [],
+  "slab": [
+    3.23,
+    1.64
+  ],
+  "order": 114
+}

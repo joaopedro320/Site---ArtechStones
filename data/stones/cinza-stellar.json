@@ -3,8 +3,12 @@
   "name": "Cinza Stellar",
   "line": "quartzo",
   "image": "cinza-stellar.jpg",
+  "illustrative": true,
   "soldOut": false,
   "finishes": [],
-  "order": 19,
-  "illustrative": true
+  "slab": [
+    3.22,
+    1.62
+  ],
+  "order": 112
 }

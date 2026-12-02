@@ -6,6 +6,9 @@
   "image": "corumbazinho.jpg",
   "soldOut": false,
   "finishes": [],
-  "order": 29,
-  "illustrative": true
+  "slab": [
+    2.93,
+    2.09
+  ],
+  "order": 301
 }
